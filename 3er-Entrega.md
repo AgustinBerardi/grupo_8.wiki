@@ -1,0 +1,5 @@
+23/04/2016 - Reunión del equipo para confección de [PGP](https://github.com/AgustinBerardi/grupo_8/blob/master/PGP.docx), [SRS corregido](https://github.com/AgustinBerardi/grupo_8/blob/master/SRS-Correcion-.docx) y [Entrevista 2 corregida](https://github.com/AgustinBerardi/grupo_8/blob/master/Entrevista2Correccion.docx).
+
+03/05/2016 - Reunión del equipo para confección de [PGP](https://github.com/AgustinBerardi/grupo_8/blob/master/PGP.docx), [SRS corregido](https://github.com/AgustinBerardi/grupo_8/blob/master/SRS-Correcion-.docx) y [Entrevista 2 corregida](https://github.com/AgustinBerardi/grupo_8/blob/master/Entrevista2Correccion.docx).
+
+06/05/2016 - Entrega de [PGP](https://github.com/AgustinBerardi/grupo_8/blob/master/PGP.docx), [SRS corregido](https://github.com/AgustinBerardi/grupo_8/blob/master/SRS-Correcion-.docx) y [Entrevista 2 corregida](https://github.com/AgustinBerardi/grupo_8/blob/master/Entrevista2Correccion.docx).
