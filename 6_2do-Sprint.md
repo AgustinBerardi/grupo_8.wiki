@@ -7,3 +7,7 @@
 17/06/2016 - Reunión del equipo, 2do Sprint
 
 19/06/2016 - Reunión del equipo, 2do Sprint
+
+22/06/2016 - Reunión del equipo, 2do Sprint
+
+24/06/2016 - 2da Demo
