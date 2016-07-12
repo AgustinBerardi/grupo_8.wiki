@@ -9,3 +9,5 @@
 5 - [1er Sprint](https://github.com/AgustinBerardi/grupo_8/wiki/5_1er-Sprint)
 
 6 - [2do Sprint](https://github.com/AgustinBerardi/grupo_8/wiki/6_2do-Sprint)
+
+7 - [3er Sprint](https://github.com/AgustinBerardi/grupo_8/wiki/7_3er-Sprint)
